@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Hoạt động cộng đồng tại Hải Phòng</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:'Be Vietnam Pro',sans-serif;
+color:white;
+background:#0f172a;
+overflow-x:hidden;
+}
+
+/* nền động */
+body::before{
+content:"";
+position:fixed;
+width:200%;
+height:200%;
+background:linear-gradient(45deg,#6366f1,#ec4899,#06b6d4,#22c55e);
+animation:bgMove 15s linear infinite;
+z-index:-1;
+opacity:0.25;
+}
+
+@keyframes bgMove{
+0%{transform:translate(0,0)}
+50%{transform:translate(-25%,-25%)}
+100%{transform:translate(0,0)}
+}
+
+/* nav */
+nav{
+position:fixed;
+width:100%;
+top:0;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+padding:15px;
+text-align:center;
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+}
+nav a:hover{color:#c4b5fd}
+
+/* hero */
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+header h1{
+font-size:48px;
+background:linear-gradient(90deg,#fff,#c4b5fd);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+header p{opacity:0.8;margin-top:15px}
+
+/* section */
+section{
+padding:120px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+.section-title{
+font-size:30px;
+margin-bottom:20px;
+color:#ddd6fe;
+}
+
+/* glass card */
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,0.15);
+padding:30px;
+border-radius:20px;
+margin:20px 0;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 50px rgba(0,0,0,0.6);
+}
+
+p{
+line-height:1.8;
+margin-bottom:15px;
+}
+
+/* team */
+.team{text-align:center;padding:80px 20px}
+
+.members{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:12px;
+}
+
+.member{
+padding:10px 18px;
+border-radius:25px;
+background:rgba(255,255,255,0.1);
+}
+
+.member:hover{
+background:#c4b5fd;
+color:black;
+}
+
+/* credit */
+.credit{
+margin-top:30px;
+font-size:14px;
+opacity:0.75;
+}
+
+/* scroll */
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+.show{
+opacity:1;
+transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#p1">Thực trạng</a>
+<a href="#p2">Cần thiết</a>
+<a href="#p3">Trách nhiệm</a>
+<a href="#p4">Liên hệ</a>
+</nav>
+
+<header>
+<h1>Hoạt động cộng đồng tại Hải Phòng</h1>
+<p>Một góc nhìn toàn diện về vai trò của học sinh trong xã hội hiện đại</p>
+</header>
+
+<section id="p1" class="fade">
+<div class="section-title">1. Thực trạng và các hoạt động cộng đồng</div>
+<div class="card">
+<p>
+Hải Phòng là một thành phố lớn với nhiều hoạt động cộng đồng phong phú và đa dạng. Các chương trình như bảo vệ môi trường, tổ chức từ thiện, hiến máu nhân đạo hay các chiến dịch tình nguyện luôn thu hút sự tham gia đông đảo của người dân, đặc biệt là học sinh và sinh viên. Những hoạt động này không chỉ góp phần xây dựng một xã hội tốt đẹp hơn mà còn tạo điều kiện để mỗi cá nhân phát triển kỹ năng sống, tinh thần trách nhiệm và ý thức cộng đồng. Trong bối cảnh xã hội ngày càng phát triển, việc tham gia các hoạt động cộng đồng trở nên quan trọng hơn bao giờ hết, bởi nó giúp gắn kết con người với nhau và tạo nên một môi trường sống tích cực, nhân văn.
+</p>
+</div>
+</section>
+
+<section id="p2" class="fade">
+<div class="section-title">2. Sự cần thiết của việc tham gia</div>
+<div class="card">
+<p>
+Việc tham gia các hoạt động cộng đồng mang lại nhiều lợi ích thiết thực cho học sinh. Không chỉ giúp rèn luyện kỹ năng giao tiếp, làm việc nhóm và giải quyết vấn đề, những hoạt động này còn giúp học sinh hiểu rõ hơn về giá trị của sự sẻ chia và tinh thần trách nhiệm đối với xã hội. Bên cạnh đó, việc tham gia hoạt động cộng đồng còn góp phần định hình nhân cách, giúp học sinh trở nên tự tin, năng động và có ý thức hơn trong cuộc sống. Trong một xã hội hiện đại, nơi mà sự cạnh tranh ngày càng lớn, những kỹ năng mềm và giá trị nhân văn này chính là nền tảng quan trọng giúp mỗi cá nhân phát triển bền vững.
+</p>
+</div>
+</section>
+
+<section id="p3" class="fade">
+<div class="section-title">3. Trách nhiệm của học sinh</div>
+<div class="card">
+<p>
+Học sinh là thế hệ trẻ, đóng vai trò quan trọng trong việc xây dựng và phát triển xã hội trong tương lai. Vì vậy, mỗi học sinh cần nhận thức rõ trách nhiệm của mình trong việc tham gia các hoạt động cộng đồng. Từ những hành động nhỏ như giữ gìn vệ sinh môi trường, giúp đỡ bạn bè, đến việc tham gia các chương trình tình nguyện lớn hơn, tất cả đều góp phần tạo nên những giá trị tích cực cho xã hội. Quan trọng hơn, việc chủ động tham gia các hoạt động này còn giúp học sinh hình thành lối sống tích cực, biết quan tâm đến người khác và có trách nhiệm với cộng đồng xung quanh.
+</p>
+</div>
+</section>
+
+<section id="p4" class="fade">
+<div class="section-title">4. Liên hệ bản thân</div>
+<div class="card">
+<p>
+Bản thân mỗi học sinh cần tự ý thức được vai trò của mình trong cộng đồng và chủ động tham gia các hoạt động phù hợp với khả năng. Từ những việc nhỏ như giữ gìn vệ sinh lớp học, tham gia các hoạt động của trường, đến những hoạt động lớn hơn như tình nguyện hay từ thiện, tất cả đều góp phần tạo nên một môi trường sống tốt đẹp hơn. Việc tham gia các hoạt động cộng đồng không chỉ giúp bản thân trưởng thành mà còn góp phần xây dựng một xã hội văn minh, nhân ái và phát triển bền vững trong tương lai.
+</p>
+</div>
+</section>
+
+<div class="team">
+<h2>Nhóm thực hiện</h2>
+
+<div class="members">
+<div class="member">Lê An (Trưởng nhóm)</div>
+<div class="member">Văn Phong</div>
+<div class="member">Mai Quỳnh</div>
+<div class="member">Diệp</div>
+<div class="member">Huyền</div>
+<div class="member">Mai Anh B</div>
+<div class="member">Xuân Phong</div>
+<div class="member">Thanh Phương</div>
+<div class="member">Phương Nhi</div>
+<div class="member">Huy</div>
+<div class="member">Công Thành</div>
+<div class="member">Phương Linh</div>
+</div>
+
+<div class="credit">
+© 2026 | Sản phẩm được tạo và góp sức bởi các thành viên tổ 2 9D
+</div>
+
+</div>
+
+<script>
+const fades=document.querySelectorAll('.fade');
+window.addEventListener('scroll',()=>{
+fades.forEach(el=>{
+if(el.getBoundingClientRect().top<window.innerHeight-100){
+el.classList.add('show');
+}
+});
+});
+</script>
+
+</body>
+</html>
